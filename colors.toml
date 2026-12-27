@@ -1,0 +1,34 @@
+# Geode: Cool minerals after dark
+# For Omarchy 4.6. Built from a palette by jaimin (@jaimintf): #BEE598 #8ED5CD #4BA7B8 #3F6E98 #0C1110
+
+mode = "dark"
+
+accent = "#8ed5cd"
+selection = "#283b38"
+muted = "#5a625f"
+
+background = "#0c1110"
+dark_background = "#070a09"
+darker_background = "#040605"
+lighter_background = "#1d2221"
+
+foreground = "#ddebe4"
+dark_foreground = "#8b9691"
+light_foreground = "#e5f0eb"
+bright_foreground = "#eef5f1"
+
+red = "#d09e84"
+yellow = "#aeaf7b"
+orange = "#c3a678"
+green = "#bee598"
+cyan = "#4ba7b8"
+blue = "#5080ab"
+magenta = "#c09dc6"
+brown = "#a67c5b"
+
+bright_red = "#e7b499"
+bright_yellow = "#c4c590"
+bright_green = "#d5fcae"
+bright_cyan = "#62bdcf"
+bright_blue = "#6595c1"
+bright_magenta = "#d7b3dd"
